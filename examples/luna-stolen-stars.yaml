@@ -1,0 +1,162 @@
+# Luna and the Stolen Stars — Full Example Project
+#
+# A 10-clip children's cartoon story about Luna, a brave girl who discovers
+# the stars have been stolen from the sky and sets off on a magical adventure
+# to bring them back.
+#
+# Usage:
+#   cp examples/luna-stolen-stars.yaml projects/luna-stolen-stars/project.yaml
+#   mkdir -p projects/luna-stolen-stars/{clips,frames,output}
+#   python studio.py generate luna-stolen-stars
+
+name: "Luna and the Stolen Stars"
+created: "2026-02-18T06:00:00Z"
+
+config:
+  style: "Colorful children's cartoon animation style, bright saturated colors, smooth animation, expressive characters, Studio Ghibli inspired, soft warm lighting, magical fantasy atmosphere, painterly backgrounds."
+  aspect_ratio: "16:9"
+  duration_seconds: 8
+  resolution: "1280:720"
+  fade_duration: 0.3
+
+clips:
+  - id: 1
+    scene: "village_night"
+    prompt: >
+      A cozy medieval fantasy village at night, thatched-roof cottages with warm glowing windows,
+      cobblestone streets. A young girl named Luna with long silver hair, wearing a teal cloak,
+      stands in the village square looking up at the sky in wonder. The sky is completely dark —
+      no stars at all, just an empty black void. Luna's eyes are wide with curiosity and concern.
+      Gentle fireflies float around her. Camera slowly zooms in on Luna's worried face.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 2
+    scene: "grandmother_cottage"
+    prompt: >
+      Interior of a warm, cozy witch's cottage filled with magical herbs, bubbling potions,
+      glowing crystals, and star maps on the walls. Luna stands at the doorway as her grandmother,
+      a kind elderly woman with a silver bun and twinkling eyes, gestures toward an ancient
+      leather-bound book on the table. The book glows with golden light. Grandmother looks
+      serious but loving. Warm amber candlelight fills the room. Bookshelves overflow with
+      magical tomes. A black cat sleeps by the fireplace.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 3
+    scene: "map_reveal"
+    prompt: >
+      Close-up of an ancient magical star map unrolling on a wooden table, revealing a glowing
+      path through enchanted forests, crystal mountains, and a dark castle on a distant peak.
+      Luna's small hands trace the glowing path on the map. The map's constellations twinkle
+      and animate. Grandmother's wrinkled hand points to the dark castle labeled "The Star
+      Thief's Keep." Magical sparkles drift from the map. Dramatic orchestral moment — Luna
+      looks determined and brave.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 4
+    scene: "enchanted_forest"
+    prompt: >
+      Luna walking through a magical enchanted forest at night, enormous glowing mushrooms
+      illuminate her path in blues and purples. Ancient twisted trees with glowing runes carved
+      into their bark. Friendly woodland creatures — a fox with a glowing tail, luminous
+      butterflies, tiny sprites — peek from behind the mushrooms. Luna walks confidently,
+      her teal cloak flowing behind her, holding a small lantern. Mysterious but wonder-filled
+      atmosphere. Magical mist rolls along the forest floor.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 5
+    scene: "crystal_bridge"
+    prompt: >
+      Luna reaches a breathtaking crystal bridge spanning a vast chasm filled with swirling
+      purple clouds far below. The bridge is made of pure transparent crystal, each step
+      refracts rainbow light. On the other side, the dark castle looms. Luna steps onto the
+      bridge carefully, amazed by the rainbow light dancing around her. Wind whips her silver
+      hair. Below the clouds, faint star-shaped lights drift — captured stars! Luna's
+      expression shifts from wonder to determination. Epic wide camera angle.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 6
+    scene: "star_thief_tower"
+    prompt: >
+      Interior of the Star Thief's tower — a dramatic circular chamber with arched stone windows.
+      In the center, thousands of captured stars are imprisoned in glass jars on towering
+      shelves, each jar glowing with different colored light. The Star Thief — a tall shadowy
+      figure in a star-covered robe with a mask of crescent moons — stands with his back to
+      Luna, admiring his collection. Luna peeks through the doorway, eyes wide at the sight
+      of all the imprisoned stars. Her lantern flickers. Tense atmosphere.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 7
+    scene: "confrontation"
+    prompt: >
+      Luna steps boldly into the tower chamber, pointing her lantern at the Star Thief.
+      The Star Thief turns dramatically — his mask shows crescent moons and his robes
+      shimmer with stolen starlight. Luna shouts "Return the stars!" with fierce courage.
+      The Star Thief looks surprised — no one has ever challenged him before. The jars
+      of captured stars tremble on the shelves. Dramatic lighting — Luna glows with warm
+      golden light while the Star Thief is surrounded by cold blue shadows. Epic standoff.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 8
+    scene: "stars_released"
+    prompt: >
+      Luna uses her grandmother's magic — she holds up a glowing star-shaped amulet that
+      bursts with brilliant golden light. The Star Thief recoils. All the glass jars on
+      the shelves shatter simultaneously in a shower of crystal and light. Thousands of
+      stars burst free as tiny glowing orbs, swirling around the room in a magnificent
+      spiral. The Star Thief's shadowy form dissolves into harmless black smoke. Luna
+      stands in the center of the swirling stars, arms wide open, laughing with joy.
+      Magical and triumphant.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 9
+    scene: "stars_return"
+    prompt: >
+      Exterior shot: the dark castle crumbles as thousands of stars stream upward into the
+      night sky like a river of light. The village far below is lit up as stars return to
+      the sky. Villagers run outside their cottages pointing upward in amazement and joy.
+      The black sky transforms into a spectacular starfield — the Milky Way blazes across
+      the heavens. Luna rides the last large star — a shooting star — arcing back toward
+      the village, laughing with delight. Triumphant, joyful music implied.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null
+
+  - id: 10
+    scene: "homecoming"
+    prompt: >
+      Luna lands softly in the village square, the sky now blazing with stars above.
+      Her grandmother rushes to embrace her, tears of pride in her eyes. Villagers surround
+      them cheering and celebrating. Children point excitedly at the glittering night sky.
+      The black cat from grandmother's cottage winds around Luna's feet purring. Luna looks
+      up at the stars with a warm smile — one particular star winks at her playfully.
+      Warm, heartwarming ending scene. The village is lit by starlight and celebration.
+      Iris-out fade to black as Luna waves at the winking star.
+    status: "pending"
+    file: null
+    attempts: 0
+    last_error: null

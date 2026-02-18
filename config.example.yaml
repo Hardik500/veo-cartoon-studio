@@ -1,0 +1,17 @@
+# Copy this file to config.yaml and fill in your values.
+# config.yaml is gitignored — never commit real credentials.
+
+google:
+  service_account_path: "/path/to/your/service-account.json"
+  project_id: "your-gcp-project-id"
+  location: "us-central1"
+
+gcs:
+  bucket: "your-bucket-name"
+
+veo:
+  model_generate: "veo-3.0-generate-preview"
+  model_extend: "veo-3.1-generate-preview"
+  clip_delay_seconds: 10
+  max_retries: 2
+  poll_max_wait: 700
